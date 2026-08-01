@@ -1,0 +1,2 @@
+export type Item={id:number;name:string;detail:string;price:number;emoji:string;color:string};
+export const items:Item[]=[{id:1,name:'Collard Greens',detail:'per bunch',price:25,emoji:'🥬',color:'#DCEAA0'},{id:2,name:'Ripe Tomatoes',detail:'per kg',price:120,emoji:'🍅',color:'#F7B5A2'},{id:3,name:'Hass Avocados',detail:'3 pieces',price:100,emoji:'🥑',color:'#C8DFA5'},{id:4,name:'Red Onions',detail:'per kg',price:135,emoji:'🧅',color:'#E6C4D8'}];

@@ -1,0 +1,1 @@
+{"name":"mama-mboga-marketplace","private":true,"workspaces":["apps/web","apps/mobile"],"scripts":{"dev:web":"npm run dev --workspace=mama-mboga-web","dev:mobile":"npm run start --workspace=@mamamboga/mobile","build:web":"npm run build --workspace=mama-mboga-web","typecheck":"npm run typecheck --workspaces --if-present"}}

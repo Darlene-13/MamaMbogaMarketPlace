@@ -1,0 +1,4 @@
+export const API_URL=(process.env.EXPO_PUBLIC_API_URL??'http://localhost:8000/api/v1').replace(/\/$/,'');
+export async function getProducts(){const response=await fetch(`${API_URL}/products`);if(!response.ok)throw Error('Products request failed');return response.json();}
+export async function getNearbyVendors(lat:number,lng:number){const response=await fetch(`${API_URL}/vendors/nearby?lat=${lat}&lng=${lng}`);if(!response.ok)throw Error('Vendors request failed');return response.json();}
+export async function createOrder(token:string,payload:unknown){const response=await fetch(`${API_URL}/orders`,{method:'POST',headers:{'Content-Type':'application/json',Authorization:`Bearer ${token}`},body:JSON.stringify(payload)});if(!response.ok)throw Error('Order request failed');return response.json();}
